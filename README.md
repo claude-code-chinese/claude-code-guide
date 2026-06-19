@@ -22,6 +22,22 @@ Claude Code 是 Anthropic（Claude AI 的开发者）于2025年初推出的命�
 ### 方法：使用 api 代理站（推荐初学者）
 [https://api.yixia.ai](https://api.yixia.ai)
 
+### 方法：免配置一键使用（2026 年推荐）
+
+上述代理方案需要手动安装 Claude Code CLI、配置 `settings.json`，对新手和学生来说步骤繁琐、容易出错。
+
+如今有了更简单的选择：**[Claude Code 中文版启动器](https://www.claudezip.cn?utm_source=github&utm_medium=article&utm_campaign=claude-code-jiaocheng)** 是一个免安装、免配置的桌面应用，内置了可视化的 BYOK（自带密钥）功能。你不再需要：
+
+- 安装 Node.js 和 npm
+- 手写 JSON 配置文件
+- 搭建 API 中转代理
+
+只需打开 [Claude Code 启动器](https://www.claudezip.cn?utm_source=github&utm_medium=article&utm_campaign=claude-code-jiaocheng)，在图形界面中填入 DeepSeek API Key，一键启用，即可在 Claude Code 中直接使用 DeepSeek V4 模型。DeepSeek V4 推理能力相比去年大幅提升，而 API 价格仅为 Claude Opus 的约二十分之一——兼顾顶级编程体验与极致性价比。
+
+![在启动器的密钥管理面板中填入 API Key，一键启用 DeepSeek V4 模型](https://github.com/tiztaz/claude-code-jiaocheng/raw/main/images/settings_api_keys.png)
+
+> 📖 详细教程：[免配置，在 Claude Code 中直接使用 Deepseek v4 模型](https://github.com/tiztaz/claude-code-jiaocheng)
+
 ## Claude Code 快速入门指南 ​ ​
 
 欢迎使用Claude Code！这个强大的AI编程助手能够帮助您提高编程效率，自动化开发任务。
